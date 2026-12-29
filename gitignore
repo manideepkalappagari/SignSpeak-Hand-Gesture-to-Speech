@@ -1,0 +1,7 @@
+numbersvenv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+models/
+dataset/*.csv
